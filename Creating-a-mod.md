@@ -65,6 +65,39 @@ public static class Main {
 }
 ```
 Now, before compiling your code, make sure that the build configuration is set to Release.<br>
+You will then find the compiled DLL inside the bin folder, and release folder, it should have the same name as your project.
 
 ## Having the game recognise your mod
 We still got a few more things to do before the game can recognise your mod.<br>
+Go to your Mods folder and create a new folder with the name of your mod.<br>
+Inside, create a info.json file with at least the required fields shown below.
+```json
+{
+  "Id": "TestMod", - Required
+  "DisplayName": "Test Mod", - Required
+  "Author": "username", - Required
+  "Version": "1.2.3.4", - Required
+  "ManagerVersion": "0.24.0.0", - Required
+  "AssemblyName": "TestMod.dll", - Required
+  "EntryMethod": "TestMod.Main.Load", - Required
+  "GameVersion": "1.0", - Optional
+  "Requirements": ["SomeMod", "AnotherMod"], - Optional
+  "LoadAfter": ["SomeMod", "AnotherMod"], - Optional
+  "HomePage": "https://www.google.com", - Optional
+  "Repository": "https://github.com/MaxWasUnavailable/SailwindModRepository", - Optional
+  "Tags": ["Test", "Weather", "Overhaul"], - Optional
+  "Incompatible": ["YetAnotherMod"], - Optional
+  "ModloaderRequired": true, - Optional
+  "Description": "This is a generic description." - Optional
+}
+```
+The Id can be whatever, but it is recommended that it is the same as your DLL name.<br>
+Display name is the name that will display inside the game and in the Sailwind Mod Manager.<br>
+Author is pretty self-explanatory, put your name here.<br>
+The version is the version of your mod.<br>
+It is recommended to keep the ManagerVersion as it is already "0.24.0.0", as this related to the version of UMM.<br>
+AssemblyName will be the name of your DLL.<br>
+EntryMethod is the path to the Load function inside your DLL, this is usually %namespace%.Main.Load, %namespace% being the namespace your Main class is located in.<br>
+<!-- Put optional stuff here -->
+<br>
+And now your mod will be loaded into the game.
