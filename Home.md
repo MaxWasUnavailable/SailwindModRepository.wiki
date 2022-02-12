@@ -1,0 +1,3 @@
+Welcome to the SailwindModRepository wiki!
+
+The purpose of this wiki is to document Sailwind modding in order to help new modders, as well as act as a reference with commonly used methods, classes, etc...
