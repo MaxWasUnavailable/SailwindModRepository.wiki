@@ -101,3 +101,6 @@ EntryMethod is the path to the Load function inside your DLL, this is usually %n
 <!-- Put optional stuff here -->
 <br>
 And now your mod will be loaded into the game.
+
+## What Next
+Modding Sailwind uses Harmony to patch functions, you can look at what you can do by looking at the source code of different mods and by looking at the documentation of Harmony https://harmony.pardeike.net/articles/intro.html
