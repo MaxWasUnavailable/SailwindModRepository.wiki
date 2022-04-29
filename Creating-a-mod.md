@@ -91,13 +91,13 @@ Inside, create a info.json file with at least the required fields shown below.
   "Description": "This is a generic description." - Optional
 }
 ```
-The Id can be whatever, but it is recommended that it is the same as your DLL name.<br>
-Display name is the name that will display inside the game and in the Sailwind Mod Manager.<br>
-Author is pretty self-explanatory, put your name here.<br>
-The version is the version of your mod.<br>
-It is recommended to keep the ManagerVersion as it is already "0.24.0.0", as this related to the version of UMM.<br>
-AssemblyName will be the name of your DLL.<br>
-EntryMethod is the path to the Load function inside your DLL, this is usually %namespace%.Main.Load, %namespace% being the namespace your Main class is located in.<br>
+The `Id` can be whatever, but it is recommended that it is the same as your DLL name.<br>
+`DisplayName` is the name that will display inside the game and in the Sailwind Mod Manager.<br>
+`Author` is pretty self-explanatory, put your name here.<br>
+The `Version` is the version of your mod.<br>
+It is recommended to keep the `ManagerVersion` as it is already "0.24.0.0", as this related to the version of UMM.<br>
+`AssemblyName` will be the name of your DLL.<br>
+`EntryMethod` is the path to the Load function inside your DLL, this is usually %namespace%.Main.Load, %namespace% being the namespace your Main class is located in.<br>
 <!-- Put optional stuff here -->
 <br>
 And now your mod will be loaded into the game.
